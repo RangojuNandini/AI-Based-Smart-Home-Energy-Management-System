@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.streamlit/
+.venv/
+venv/
+analyzed_energy_dataset.csv
+
